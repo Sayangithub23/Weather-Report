@@ -20,9 +20,6 @@ for multiple Indian cities using a public weather API.
 - Power Query (API data ingestion & transformation)
 - WeatherAPI.com (REST API)
 
-### Live Dashboard
-🔗 [View Interactive Dashboard](PASTE_POWER_BI_LINK_HERE)
-
 ### Screenshots
 ![Chennai](screenshots\Chennai.png)
 ![Delhi](screenshots\Delhi.png)
