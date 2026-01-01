@@ -21,6 +21,6 @@ for multiple Indian cities using a public weather API.
 - WeatherAPI.com (REST API)
 
 ### Screenshots
-![Chennai](screenshots\Chennai.png)
-![Delhi](screenshots\Delhi.png)
-![Mumbai](screenshots\Mumbai.png)
+![Chennai](screenshots/Chennai.png)
+![Delhi](screenshots/Delhi.png)
+![Mumbai](screenshots/Mumbai.png)
